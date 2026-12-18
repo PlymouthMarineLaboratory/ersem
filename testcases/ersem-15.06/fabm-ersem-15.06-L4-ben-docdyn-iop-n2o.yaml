@@ -761,7 +761,7 @@ instances:
       composition: n                                       # composition (any combination of c,n,p,s,o,a)
       c0: 0.0003                                           # background carbon concentration (mg C/m^2), default = 0.0
       last_layer: 2                                        # sediment layer where concentration drops to zero, default = 3
-      relax: 5.0                                           # rate of relaxation towards equilibrium concentration profile (1/d)
+      relax: 5.0                                           # time scale of relaxation towards equilibrium concentration profile (d)
       minD: 0.0001                                         # minimum depth of zero-concentration isocline (m)
       TA_factor: -1.                                       # scaling factor (sign) of the effect of benthic-pelagic fluxes on TA
     initialization:
@@ -799,7 +799,7 @@ instances:
     parameters:
       composition: o                                       # composition (any combination of c,n,p,s,o,a)
       last_layer: 1                                        # sediment layer where concentration drops to zero, default = 3
-      relax: 5.0                                           # rate of relaxation towards equilibrium concentration profile (1/d)
+      relax: 5.0                                           # time scale of relaxation towards equilibrium concentration profile (d)
       minD: 0.0001                                         # minimum depth of zero-concentration isocline (m)
     initialization:
       o: 0.0225                                            # oxygen (mmol/m^2)
@@ -811,9 +811,7 @@ instances:
     model: ersem/benthic_column_dissolved_matter
     parameters:
       composition: n                                       # composition (any combination of c,n,p,s,o,a)
-      last_layer: 2                                        # sediment layer where concentration drops to zero, default = 3
-      relax: 5.0                                           # rate of relaxation towards equilibrium concentration profile (1/d)
-      minD: 0.0001                                         # minimum depth of zero-concentration isocline (m)
+      # last_layer: 2 (with relax, minD) removed: it made G5 also set the layer 2 depth (D2m) together with K3, which trapped phosphate in the sediment
     initialization:
       n: 0.0                                             # nitrogen  (mmol/m^2)
     coupling:
