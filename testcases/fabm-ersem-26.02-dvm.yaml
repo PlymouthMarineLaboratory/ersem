@@ -91,6 +91,8 @@ instances:
     parameters:
       composition: cnpf                                    # elemental composition
       c0: 0.0033                                           # background carbon concentration (mg C/m^3), default = 0.0
+      iopABS: 1e-05                                        # specific shortwave absorption (m^2/mg C), default = 0.0
+      iopBBS: 1.6e-05                                      # specific shortwave backscatter (m^2/mg C), default = 0.0
       rm: 1.0                                              # sinking velocity (m/d), default = 0.0  NB: see release notes regarding this parameter value
       ndeposition: 2                                       # number of target pools for sedimentation, default = 1
       qxc2: 0.1                                            # fraction of carbon sinking into deposition target 2 (-)
@@ -109,6 +111,8 @@ instances:
     parameters:
       composition: cnpsf                                   # elemental composition
       c0: 0.0033                                           # background carbon concentration (mg C/m^3), default = 0.0
+      iopABS: 1e-05                                        # specific shortwave absorption (m^2/mg C), default = 0.0
+      iopBBS: 1.6e-05                                      # specific shortwave backscatter (m^2/mg C), default = 0.0
       rm: 10.0 #5.0                                        # sinking velocity (m/d), default = 0.0  NB: see release notes regarding this parameter value
       ndeposition: 2                                       # number of target pools for sedimentation, default = 1
       qxc2: 0.1                                            # fraction of carbon sinking into deposition target 2 (-)
@@ -129,6 +133,8 @@ instances:
     parameters:
       composition: cnps                                    # elemental composition
       c0: 0.0033                                           # background carbon concentration (mg C/m^3), default = 0.0
+      iopABS: 1e-05                                        # specific shortwave absorption (m^2/mg C), default = 0.0
+      iopBBS: 1.6e-05                                      # specific shortwave backscatter (m^2/mg C), default = 0.0
       rm: 50.0 #10.0                                       # sinking velocity (m/d), default = 0.0  NB: see release notes regarding this parameter value
       ndeposition: 2                                       # number of target pools for sedimentation, default = 1
       qxc2: 0.1                                            # fraction of carbon sinking into deposition target 2 (-)
@@ -262,7 +268,7 @@ instances:
       q10: 2.0                                             # Q_10 temperature coefficient (-)
       srs: 0.04                                            # specific rest respiration at reference temperature (1/d)
       pu_ea: 0.05                                          # excreted fraction of primary production (-)
-      exulim: 0.3                                      # excreted fraction of primary production due to nutrient stress,maximum=1._rk-self%pu_ea
+      exulim: 0.3                                          # excreted fraction of primary production due to nutrient stress,maximum=1._rk-self%pu_ea
       xqcpx: 1.3                                           # threshold for phosphorus limitation, relative to minimum ratio,default=2.0_rk
       xqcnx: 1.3                                           # threshold for nitrogen limitation, relative to minimum ratio, default=2.0_rk
       pu_ra: 0.2                                           # respired fraction of primary production (-)
@@ -462,7 +468,7 @@ instances:
       pu_ea: 0.05                                          # excreted fraction of primary production (-)
       exulim: 0.3                                          # excreted fraction of primary production due to nutrient stress,maximum=1._rk-self%pu_ea
       xqcpx: 1.3                                           # threshold for phosphorus limitation, relative to minimum ratio,default=2.0_rk
-      xqcpx: 1.3                                           # threshold for nitrogen limitation, relative to minimum ratio, default=2.0_rk
+      xqcnx: 1.3                                           # threshold for nitrogen limitation, relative to minimum ratio, default=2.0_rk
       pu_ra: 0.2                                           # respired fraction of primary production (-)
       qnlc: 0.0042                                         # minimum nitrogen to carbon ratio (mmol N/mg C)
       qplc: 0.0001                                         # minimum phosphorus to carbon ratio (mmol P/mg C)
