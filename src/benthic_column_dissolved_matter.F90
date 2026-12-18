@@ -92,7 +92,7 @@ contains
       if (composition=='') call self%fatal_error('benthic_dissolved_matter_initialize','composition must include at least one chemical constituent')
       if (self%last_layer/=nlayers .and. len_trim(composition)>1) call self%fatal_error('benthic_dissolved_matter_initialize','last_layer cannot be set for solutes with more than one chemical constituent')
       if (self%last_layer/=nlayers) then
-         call self%get_parameter(self%relax,'relax','1/d','rate of relaxation towards equilibrium concentration profile')
+         call self%get_parameter(self%relax,'relax','d','time scale of relaxation towards equilibrium concentration profile')
          call self%get_parameter(self%minD, 'minD','m',  'minimum depth of zero-concentration isocline')
 
          write (index,'(i0)') self%last_layer
